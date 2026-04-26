@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ULIS AI – Smart | Ethical | Effective</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Nunito:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: "#1e90ff",
+            "pri-dark": "#1565c0",
+            secondary: "#3d3aa0",
+            "sec-dark": "#2e2b8a",
+            surface: "#f4f6ff",
+            border: "#e8eaf6",
+            muted: "#6b7280",
+          },
+          fontFamily: {
+            sans: ["Be Vietnam Pro", "sans-serif"],
+            display: ["Nunito", "sans-serif"],
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-surface min-h-screen flex flex-col">
+
+  <!-- ═══ NAVBAR ═══ -->
+  <header id="navbar"
+    class="bg-white/95 backdrop-blur-md sticky top-0 z-50 border-b border-indigo-100 shadow-sm transition-all duration-300">
+    <div class="flex items-center justify-between px-6 lg:px-12 h-16 max-w-[1440px] mx-auto">
+      <a href="#hero" class="flex items-center gap-2">
+        <img src="images/logo.png" alt="ULIS AI" class="h-14 w-auto" />
+      </a>
+      <nav class="hidden md:flex items-center gap-1 text-sm font-semibold">
+        <a href="#hero"
+          class="nav-link px-3 py-2 rounded-lg text-gray-600 hover:text-primary hover:bg-blue-50 transition-all">Trang
+          chủ</a>
+        <a href="#benefits"
+          class="nav-link px-3 py-2 rounded-lg text-gray-600 hover:text-primary hover:bg-blue-50 transition-all">Lợi
+          ích</a>
+        <a href="#prompt-library"
+          class="nav-link px-3 py-2 rounded-lg text-gray-600 hover:text-primary hover:bg-blue-50 transition-all">Thư
+          viện Prompt</a>
+        <a href="#learning-hub"
+          class="nav-link px-3 py-2 rounded-lg text-gray-600 hover:text-primary hover:bg-blue-50 transition-all">Học
+          liệu</a>
+        <a href="#ai-ethics"
+          class="nav-link px-3 py-2 rounded-lg text-gray-600 hover:text-primary hover:bg-blue-50 transition-all">AI có
+          trách nhiệm</a>
+        <a href="#testimonials"
+          class="nav-link px-3 py-2 rounded-lg text-gray-600 hover:text-primary hover:bg-blue-50 transition-all">Đánh
+          giá</a>
+        <a href="#contact"
+          class="nav-link px-3 py-2 rounded-lg text-gray-600 hover:text-primary hover:bg-blue-50 transition-all">Liên
+          hệ</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="#register"
+          class="hidden md:inline-flex items-center gap-2 text-white text-sm font-bold px-5 py-2.5 rounded-xl transition-all shadow-lg shadow-blue-200"
+          style="background:linear-gradient(90deg,#1e90ff,#3d3aa0)">
+          <span class="material-symbols-outlined text-[16px]"
+            style="font-variation-settings:'FILL' 1">rocket_launch</span>
+          Đăng ký ngay
+        </a>
+        <button id="hamburger" class="md:hidden p-2 rounded-lg hover:bg-gray-100">
+          <span class="w-5 h-0.5 bg-gray-700 rounded block mb-1.5"></span>
+          <span class="w-5 h-0.5 bg-gray-700 rounded block mb-1.5"></span>
+          <span class="w-5 h-0.5 bg-gray-700 rounded block"></span>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="flex-col gap-1 px-6 pb-4 bg-white border-t border-indigo-100 md:hidden">
+      <a href="#hero"
+        class="block px-3 py-2.5 rounded-lg text-gray-700 hover:text-primary hover:bg-blue-50 font-semibold">Trang
+        chủ</a>
+      <a href="#benefits"
+        class="block px-3 py-2.5 rounded-lg text-gray-700 hover:text-primary hover:bg-blue-50 font-semibold">Lợi ích</a>
+      <a href="#prompt-library"
+        class="block px-3 py-2.5 rounded-lg text-gray-700 hover:text-primary hover:bg-blue-50 font-semibold">Thư viện
+        Prompt</a>
+      <a href="#learning-hub"
+        class="block px-3 py-2.5 rounded-lg text-gray-700 hover:text-primary hover:bg-blue-50 font-semibold">Học
+        liệu</a>
+      <a href="#ai-ethics"
+        class="block px-3 py-2.5 rounded-lg text-gray-700 hover:text-primary hover:bg-blue-50 font-semibold">AI có trách
+        nhiệm</a>
+      <a href="#testimonials"
+        class="block px-3 py-2.5 rounded-lg text-gray-700 hover:text-primary hover:bg-blue-50 font-semibold">Đánh
+        giá</a>
+      <a href="#contact"
+        class="block px-3 py-2.5 rounded-lg text-gray-700 hover:text-primary hover:bg-blue-50 font-semibold">Liên hệ</a>
+      <a href="#register"
+        class="mt-2 flex items-center justify-center gap-2 text-white font-bold px-4 py-2.5 rounded-xl"
+        style="background:linear-gradient(90deg,#1e90ff,#3d3aa0)">Đăng ký ngay</a>
+    </div>
+  </header>
+
+  <!-- ═══ HERO ═══ -->
+  <section id="hero" class="hero-new min-h-[92vh] flex items-center">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <div class="relative z-10 max-w-[1440px] mx-auto px-6 lg:px-12 py-20 w-full">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <div>
+          <div
+            class="inline-flex items-center gap-2 bg-white/15 border border-white/25 text-blue-100 text-xs font-bold px-4 py-2 rounded-full mb-8 backdrop-blur-sm">
+            <span class="material-symbols-outlined text-[14px]" style="font-variation-settings:'FILL' 1">stars</span>
+            SMART · ETHICAL · EFFECTIVE
+          </div>
+          <h1 class="font-display font-black text-5xl lg:text-6xl text-white leading-tight mb-6">
+            Làm chủ<br />
+            <span class="hero-highlight">Trí tuệ nhân tạo</span><br />
+            trong <span class="hero-highlight2">học tập</span>
+          </h1>
+          <p class="text-blue-200 text-lg leading-relaxed mb-10 max-w-lg">
+            ULIS AI là trạm thông tin giúp sinh viên khai thác sức mạnh của AI một cách <strong class="text-white">thông
+              minh</strong>, <strong class="text-white">đạo đức</strong> và <strong class="text-white">hiệu
+              quả</strong>.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4 mb-14">
+            <a href="#register"
+              class="inline-flex items-center justify-center gap-2 bg-white text-secondary font-black px-7 py-3.5 rounded-2xl text-base transition-all shadow-xl hover:shadow-2xl hover:-translate-y-1">
+              <span class="material-symbols-outlined text-[18px]"
+                style="font-variation-settings:'FILL' 1">how_to_reg</span>
+              Đăng ký miễn phí
+            </a>
+            <a href="#video-section"
+              class="inline-flex items-center justify-center gap-2 bg-white/15 hover:bg-white/25 border border-white/30 text-white font-bold px-7 py-3.5 rounded-2xl text-base transition-all hover:-translate-y-1">
+              <span class="material-symbols-outlined text-[18px]"
+                style="font-variation-settings:'FILL' 1">play_circle</span>
+              Xem video demo
+            </a>
+          </div>
+          <div class="flex flex-wrap gap-4">
+            <div class="stat-pill">
+              <span class="material-symbols-outlined text-blue-300 text-[26px]"
+                style="font-variation-settings:'FILL' 1">group</span>
+              <div>
+                <div class="font-display font-black text-xl text-white">5,000+</div>
+                <div class="text-xs text-blue-300">Sinh viên</div>
+              </div>
+            </div>
+            <div class="stat-pill">
+              <span class="material-symbols-outlined text-blue-300 text-[26px]"
+                style="font-variation-settings:'FILL' 1">auto_awesome</span>
+              <div>
+                <div class="font-display font-black text-xl text-white">120+</div>
+                <div class="text-xs text-blue-300">Prompt</div>
+              </div>
+            </div>
+            <div class="stat-pill">
+              <span class="material-symbols-outlined text-blue-300 text-[26px]"
+                style="font-variation-settings:'FILL' 1">school</span>
+              <div>
+                <div class="font-display font-black text-xl text-white">30+</div>
+                <div class="text-xs text-blue-300">Khóa học</div>
+              </div>
+            </div>
+            <div class="stat-pill">
+              <span class="material-symbols-outlined text-yellow-300 text-[26px]"
+                style="font-variation-settings:'FILL' 1">star</span>
+              <div>
+                <div class="font-display font-black text-xl text-white">98%</div>
+                <div class="text-xs text-blue-300">Hài lòng</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Floating cards -->
+        <div class="relative hidden lg:block" style="min-height:420px">
+          <div class="float absolute top-0 right-4 bg-white rounded-2xl shadow-2xl p-5 w-64">
+            <div class="flex items-center gap-3 mb-3">
+              <div class="w-10 h-10 rounded-xl flex items-center justify-center"
+                style="background:linear-gradient(135deg,#1e90ff,#3d3aa0)">
+                <span class="material-symbols-outlined text-white text-[20px]"
+                  style="font-variation-settings:'FILL' 1">psychology</span>
+              </div>
+              <div>
+                <div class="font-display font-black text-sm text-gray-900">Prompt hôm nay</div>
+                <div class="text-xs text-gray-400">ChatGPT · Học thuật</div>
+              </div>
+            </div>
+            <p class="text-xs text-gray-600 bg-blue-50 rounded-xl p-3 leading-relaxed italic">"Giải thích [khái niệm]
+              đơn giản nhất kèm 3 ví dụ thực tế cho sinh viên..."</p>
+            <div class="mt-3 flex items-center gap-2">
+              <div class="w-2 h-2 rounded-full bg-green-400"></div><span class="text-xs text-gray-400">Được dùng 1,240
+                lần</span>
+            </div>
+          </div>
+          <div class="float-delay absolute top-44 right-0 bg-white rounded-2xl shadow-2xl p-5 w-56">
+            <div class="flex items-center gap-2 mb-3">
+              <span class="material-symbols-outlined text-[20px]"
+                style="font-variation-settings:'FILL' 1;color:#3d3aa0">trending_up</span>
+              <span class="font-display font-black text-sm text-gray-900">Lộ trình AI</span>
+            </div>
+            <div class="flex flex-col gap-2">
+              <div>
+                <div class="flex justify-between text-xs text-gray-500 mb-1"><span>Cơ bản</span><span>100%</span></div>
+                <div class="h-1.5 bg-blue-100 rounded-full">
+                  <div class="h-1.5 rounded-full" style="width:100%;background:linear-gradient(90deg,#1e90ff,#3d3aa0)">
+                  </div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between text-xs text-gray-500 mb-1"><span>Trung cấp</span><span>65%</span>
+                </div>
+                <div class="h-1.5 bg-blue-100 rounded-full">
+                  <div class="h-1.5 rounded-full" style="width:65%;background:linear-gradient(90deg,#1e90ff,#3d3aa0)">
+                  </div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between text-xs text-gray-500 mb-1"><span>Nâng cao</span><span>20%</span></div>
+                <div class="h-1.5 bg-blue-100 rounded-full">
+                  <div class="h-1.5 rounded-full" style="width:20%;background:linear-gradient(90deg,#1e90ff,#3d3aa0)">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="float absolute top-80 right-10 bg-white rounded-2xl shadow-2xl p-4 w-52">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-xl bg-green-50 flex items-center justify-center"><span
+                  class="material-symbols-outlined text-green-500 text-[22px]"
+                  style="font-variation-settings:'FILL' 1">verified</span></div>
+              <div>
+                <div class="font-display font-black text-sm text-gray-900">AI có đạo đức</div>
+                <div class="text-xs text-green-500 font-bold">✓ Checklist đầy đủ</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ BENEFITS ═══ -->
+  <section id="benefits" class="py-24 bg-white">
+    <div class="max-w-[1440px] mx-auto px-6 lg:px-12">
+      <div class="text-center mb-16 reveal">
+        <div class="section-badge bg-blue-50 text-primary border-blue-200">🎯 Tại sao chọn chúng tôi</div>
+        <h2 class="font-display font-black text-4xl lg:text-5xl text-gray-900 mt-4 mb-4">Lợi ích khi tham gia<br /><span
+            class="text-gradient">ULIS AI Learning Hub</span></h2>
+        <p class="text-muted max-w-xl mx-auto">Được thiết kế đặc biệt cho sinh viên Việt Nam muốn ứng dụng AI thông minh
+          và có trách nhiệm.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 mb-20">
+        <div class="benefit-card text-white reveal" style="background:linear-gradient(135deg,#1e90ff,#1565c0)">
+          <span class="material-symbols-outlined text-[40px] mb-4 opacity-90"
+            style="font-variation-settings:'FILL' 1">auto_awesome</span>
+          <h3 class="font-display font-black text-xl mb-2">120+ Prompt<br />chất lượng cao</h3>
+          <p class="text-blue-100 text-sm leading-relaxed">Tối ưu cho ChatGPT, Gemini và Copilot trong học tập hàng
+            ngày.</p>
+        </div>
+        <div class="benefit-card text-white reveal" style="background:linear-gradient(135deg,#3d3aa0,#2e2b8a)">
+          <span class="material-symbols-outlined text-[40px] mb-4 opacity-90"
+            style="font-variation-settings:'FILL' 1">school</span>
+          <h3 class="font-display font-black text-xl mb-2">Lộ trình học<br />rõ ràng</h3>
+          <p class="text-indigo-200 text-sm leading-relaxed">Từ cơ bản đến nâng cao, không cần nền tảng kỹ thuật.</p>
+        </div>
+        <div class="benefit-card text-white reveal" style="background:linear-gradient(135deg,#0ea5e9,#0284c7)">
+          <span class="material-symbols-outlined text-[40px] mb-4 opacity-90"
+            style="font-variation-settings:'FILL' 1">verified_user</span>
+          <h3 class="font-display font-black text-xl mb-2">AI có<br />trách nhiệm</h3>
+          <p class="text-sky-100 text-sm leading-relaxed">Hướng dẫn dùng AI đúng đắn, tránh vi phạm học thuật.</p>
+        </div>
+        <div class="benefit-card text-white reveal" style="background:linear-gradient(135deg,#6366f1,#4f46e5)">
+          <span class="material-symbols-outlined text-[40px] mb-4 opacity-90"
+            style="font-variation-settings:'FILL' 1">groups</span>
+          <h3 class="font-display font-black text-xl mb-2">Cộng đồng<br />5,000+ sinh viên</h3>
+          <p class="text-indigo-100 text-sm leading-relaxed">Kết nối và học hỏi cùng cộng đồng sinh viên yêu AI.</p>
+        </div>
+      </div>
+
+      <!-- Split: text trái, ảnh phải -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center reveal">
+        <div>
+          <div class="section-badge bg-blue-50 text-primary border-blue-200 mb-6">📸 Ứng dụng thực tế</div>
+          <h3 class="font-display font-black text-3xl lg:text-4xl text-gray-900 mb-6">Sinh viên ứng dụng AI<br /><span
+              class="text-gradient">trong học tập hàng ngày</span></h3>
+          <p class="text-gray-600 leading-relaxed mb-8">Từ nghiên cứu khoa học, viết luận, ôn thi đến thuyết trình —
+            ULIS AI cung cấp công cụ và kiến thức để bạn học thông minh hơn mỗi ngày.</p>
+          <div class="flex flex-col gap-4">
+            <div class="flex items-center gap-4 p-4 bg-blue-50 rounded-2xl border border-blue-100">
+              <div class="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0"
+                style="background:linear-gradient(135deg,#1e90ff,#3d3aa0)">
+                <span class="material-symbols-outlined text-white text-[20px]"
+                  style="font-variation-settings:'FILL' 1">timer</span>
+              </div>
+              <div>
+                <div class="font-bold text-gray-900 text-sm">Tiết kiệm 3–5 giờ mỗi tuần</div>
+                <div class="text-xs text-gray-500">Nhờ các prompt tối ưu hóa công việc học tập</div>
+              </div>
+            </div>
+            <div class="flex items-center gap-4 p-4 bg-indigo-50 rounded-2xl border border-indigo-100">
+              <div class="w-10 h-10 rounded-xl bg-secondary flex items-center justify-center flex-shrink-0">
+                <span class="material-symbols-outlined text-white text-[20px]"
+                  style="font-variation-settings:'FILL' 1">trending_up</span>
+              </div>
+              <div>
+                <div class="font-bold text-gray-900 text-sm">Nâng cao chất lượng bài viết</div>
+                <div class="text-xs text-gray-500">Hướng dẫn viết luận học thuật chuẩn quốc tế</div>
+              </div>
+            </div>
+            <div class="flex items-center gap-4 p-4 bg-sky-50 rounded-2xl border border-sky-100">
+              <div class="w-10 h-10 rounded-xl bg-sky-500 flex items-center justify-center flex-shrink-0">
+                <span class="material-symbols-outlined text-white text-[20px]"
+                  style="font-variation-settings:'FILL' 1">verified</span>
+              </div>
+              <div>
+                <div class="font-bold text-gray-900 text-sm">Tự tin dùng AI đúng chuẩn đạo đức</div>
+                <div class="text-xs text-gray-500">Checklist kiểm tra trước mỗi lần nộp bài</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Ảnh thực tế -->
+        <div class="grid grid-cols-2 gap-4">
+          <div class="img-card aspect-square rounded-3xl overflow-hidden shadow-xl">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=400&h=400&fit=crop"
+              alt="Sinh viên học nhóm" class="w-full h-full object-cover" />
+          </div>
+          <div class="img-card aspect-square rounded-3xl overflow-hidden shadow-xl mt-8">
+            <img src="https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=400&h=400&fit=crop"
+              alt="AI Technology" class="w-full h-full object-cover" />
+          </div>
+          <div class="img-card aspect-square rounded-3xl overflow-hidden shadow-xl -mt-8">
+            <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=400&h=400&fit=crop"
+              alt="Sinh viên học tập" class="w-full h-full object-cover" />
+          </div>
+          <div class="img-card aspect-square rounded-3xl overflow-hidden shadow-xl">
+            <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?w=400&h=400&fit=crop"
+              alt="Cộng đồng học tập" class="w-full h-full object-cover" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ VIDEO SECTION ═══ -->
+  <section id="video-section" class="py-24 bg-surface">
+    <div class="max-w-[1440px] mx-auto px-6 lg:px-12">
+      <div class="text-center mb-12 reveal">
+        <div class="section-badge bg-blue-50 text-primary border-blue-200">🎬 Video hướng dẫn</div>
+        <h2 class="font-display font-black text-4xl lg:text-5xl text-gray-900 mt-4 mb-4">Xem cách sinh viên
+          dùng<br /><span class="text-gradient">AI trong học tập</span></h2>
+        <p class="text-muted max-w-xl mx-auto">Khám phá cách ứng dụng AI thông minh, hiệu quả và có đạo đức qua các
+          video thực tế.</p>
+      </div>
+
+      <!-- Video chính -->
+      <div class="reveal mb-10">
+        <div class="relative rounded-3xl overflow-hidden shadow-2xl shadow-blue-200 border border-indigo-100"
+          style="padding-top:56.25%">
+          <iframe class="absolute inset-0 w-full h-full"
+            src="https://www.youtube.com/embed/ouJloJh7NnQ?rel=0&modestbranding=1"
+            title="Hướng Dẫn Sử Dụng ChatGPT Từ A Đến Z 2025" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+        </div>
+        <p class="text-center text-sm text-gray-400 mt-4 flex items-center justify-center gap-2">
+          <span class="material-symbols-outlined text-primary text-[18px]"
+            style="font-variation-settings:'FILL' 1">play_circle</span>
+          Hướng dẫn sử dụng ChatGPT từ A đến Z — Mới nhất 2026
+        </p>
+      </div>
+
+      <!-- 3 video nhỏ -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 reveal">
+
+        <div
+          class="bg-white rounded-2xl border border-indigo-100 overflow-hidden shadow-sm hover:shadow-lg transition-all">
+          <div class="relative" style="padding-top:56.25%">
+            <iframe class="absolute inset-0 w-full h-full"
+              src="https://www.youtube.com/embed/p8c4htJbs8U?rel=0&modestbranding=1"
+              title="Cách dùng ChatGPT hiệu quả cho học tập" frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <div class="p-5">
+            <div class="section-badge bg-blue-50 text-primary border-blue-200 mb-3">Học tập</div>
+            <h4 class="font-display font-black text-gray-900 text-sm mb-1">Cách dùng ChatGPT hiệu quả cho học tập & công
+              việc</h4>
+            <p class="text-xs text-gray-400 flex items-center gap-1"><span
+                class="material-symbols-outlined text-[14px]">schedule</span> Tiếng Việt · 2025</p>
+          </div>
+        </div>
+
+        <div
+          class="bg-white rounded-2xl border border-indigo-100 overflow-hidden shadow-sm hover:shadow-lg transition-all">
+          <div class="relative" style="padding-top:56.25%">
+            <iframe class="absolute inset-0 w-full h-full"
+              src="https://www.youtube.com/embed/rrTYJ3Pvs4Y?rel=0&modestbranding=1"
+              title="Tạo slide thuyết trình với AI" frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <div class="p-5">
+            <div class="section-badge bg-indigo-50 text-secondary border-indigo-200 mb-3">Thuyết trình</div>
+            <h4 class="font-display font-black text-gray-900 text-sm mb-1">Tạo slide thuyết trình siêu nhanh với Gamma
+              AI + ChatGPT</h4>
+            <p class="text-xs text-gray-400 flex items-center gap-1"><span
+                class="material-symbols-outlined text-[14px]">schedule</span> Tiếng Việt · 2024</p>
+          </div>
+        </div>
+
+        <div
+          class="bg-white rounded-2xl border border-indigo-100 overflow-hidden shadow-sm hover:shadow-lg transition-all">
+          <div class="relative" style="padding-top:56.25%">
+            <iframe class="absolute inset-0 w-full h-full"
+              src="https://www.youtube.com/embed/DGseLJYNwQY?rel=0&modestbranding=1" title="ChatGPT tạo bài tập học tập"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <div class="p-5">
+            <div class="section-badge bg-green-50 text-green-700 border-green-200 mb-3">Ôn tập</div>
+            <h4 class="font-display font-black text-gray-900 text-sm mb-1">Dùng ChatGPT tạo bài tập & ôn thi hiệu quả
+            </h4>
+            <p class="text-xs text-gray-400 flex items-center gap-1"><span
+                class="material-symbols-outlined text-[14px]">schedule</span> Tiếng Việt · 2024</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ PROMPT LIBRARY ═══ -->
+  <section id="prompt-library" class="py-24 bg-white">
+    <div class="max-w-[1440px] mx-auto px-6 lg:px-12">
+      <div class="text-center mb-12 reveal">
+        <div class="section-badge bg-blue-50 text-primary border-blue-200">⚡ Thư viện Prompt</div>
+        <h2 class="font-display font-black text-4xl lg:text-5xl text-gray-900 mt-4 mb-4">Prompt AI chất lượng
+          cao<br /><span class="text-gradient">dành cho sinh viên</span></h2>
+        <p class="text-muted max-w-xl mx-auto">Bộ sưu tập prompt được chọn lọc kỹ càng, khai thác tối đa ChatGPT và
+          Gemini.</p>
+      </div>
+      <div class="flex flex-wrap gap-2 justify-center mb-10 reveal">
+        <button class="filter-btn active-filter px-5 py-2 rounded-xl text-sm font-bold">Tất cả</button>
+        <button class="filter-btn inactive-filter px-5 py-2 rounded-xl text-sm font-bold">Nghiên cứu</button>
+        <button class="filter-btn inactive-filter px-5 py-2 rounded-xl text-sm font-bold">Viết luận</button>
+        <button class="filter-btn inactive-filter px-5 py-2 rounded-xl text-sm font-bold">Tóm tắt</button>
+        <button class="filter-btn inactive-filter px-5 py-2 rounded-xl text-sm font-bold">Ôn tập</button>
+        <button class="filter-btn inactive-filter px-5 py-2 rounded-xl text-sm font-bold">Thuyết trình</button>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="prompt-card reveal"
+          data-prompt="Hãy giải thích khái niệm [chủ đề] theo cách đơn giản nhất có thể, dùng ngôn ngữ phù hợp cho sinh viên đại học, kèm theo 3 ví dụ thực tế trong cuộc sống hàng ngày.">
+          <div class="prompt-card-top" style="background:linear-gradient(135deg,#1e90ff,#1565c0)">
+            <span class="material-symbols-outlined text-white text-[32px]"
+              style="font-variation-settings:'FILL' 1">lightbulb</span>
+          </div>
+          <div class="p-5">
+            <div class="flex items-start justify-between mb-3">
+              <div>
+                <h3 class="font-display font-black text-gray-900">Giải thích khái niệm</h3><span
+                  class="text-xs text-gray-400">ChatGPT · Học thuật</span>
+              </div>
+              <span class="badge-blue">Nghiên cứu</span>
+            </div>
+            <p class="text-sm text-gray-500 leading-relaxed mb-4 italic">"Giải thích [chủ đề] đơn giản nhất, kèm 3 ví dụ
+              thực tế..."</p>
+            <div class="flex items-center justify-between pt-3 border-t border-gray-100">
+              <span class="text-xs text-gray-400">❤️ 842 lượt dùng</span>
+              <button class="copy-btn" onclick="copyPrompt(this)"><span
+                  class="material-symbols-outlined text-[15px]">content_copy</span> Sao chép</button>
+            </div>
+          </div>
+        </div>
+        <div class="prompt-card reveal"
+          data-prompt="Tôi cần viết một bài luận học thuật về chủ đề [X]. Hãy giúp tôi: 1) Lập dàn ý chi tiết 5 phần, 2) Gợi ý luận điểm chính cho mỗi phần, 3) Đề xuất 5 từ khóa tìm kiếm tài liệu tham khảo uy tín.">
+          <div class="prompt-card-top" style="background:linear-gradient(135deg,#3d3aa0,#2e2b8a)">
+            <span class="material-symbols-outlined text-white text-[32px]"
+              style="font-variation-settings:'FILL' 1">edit_note</span>
+          </div>
+          <div class="p-5">
+            <div class="flex items-start justify-between mb-3">
+              <div>
+                <h3 class="font-display font-black text-gray-900">Lập dàn ý bài luận</h3><span
+                  class="text-xs text-gray-400">Gemini · Viết luận</span>
+              </div>
+              <span class="badge-indigo">Viết luận</span>
+            </div>
+            <p class="text-sm text-gray-500 leading-relaxed mb-4 italic">"Lập dàn ý 5 phần cho bài luận + luận điểm và
+              từ khóa tài liệu..."</p>
+            <div class="flex items-center justify-between pt-3 border-t border-gray-100">
+              <span class="text-xs text-gray-400">❤️ 1,204 lượt dùng</span>
+              <button class="copy-btn" onclick="copyPrompt(this)"><span
+                  class="material-symbols-outlined text-[15px]">content_copy</span> Sao chép</button>
+            </div>
+          </div>
+        </div>
+        <div class="prompt-card reveal"
+          data-prompt="Hãy tóm tắt đoạn văn bản sau đây thành 5 ý chính ngắn gọn, mỗi ý không quá 2 câu, trình bày dưới dạng bullet points rõ ràng: [dán văn bản vào đây]">
+          <div class="prompt-card-top" style="background:linear-gradient(135deg,#0ea5e9,#0284c7)">
+            <span class="material-symbols-outlined text-white text-[32px]"
+              style="font-variation-settings:'FILL' 1">summarize</span>
+          </div>
+          <div class="p-5">
+            <div class="flex items-start justify-between mb-3">
+              <div>
+                <h3 class="font-display font-black text-gray-900">Tóm tắt tài liệu</h3><span
+                  class="text-xs text-gray-400">ChatGPT · Tóm tắt</span>
+              </div>
+              <span class="badge-blue">Tóm tắt</span>
+            </div>
+            <p class="text-sm text-gray-500 leading-relaxed mb-4 italic">"Tóm tắt đoạn văn thành 5 ý chính dạng bullet
+              points..."</p>
+            <div class="flex items-center justify-between pt-3 border-t border-gray-100">
+              <span class="text-xs text-gray-400">❤️ 976 lượt dùng</span>
+              <button class="copy-btn" onclick="copyPrompt(this)"><span
+                  class="material-symbols-outlined text-[15px]">content_copy</span> Sao chép</button>
+            </div>
+          </div>
+        </div>
+        <div class="prompt-card reveal"
+          data-prompt="Tôi sắp thi môn [tên môn học]. Hãy tạo 10 câu hỏi ôn tập quan trọng nhất về chủ đề [X], kèm đáp án gợi ý ngắn gọn. Tập trung vào các khái niệm cốt lõi thường xuất hiện trong đề thi.">
+          <div class="prompt-card-top" style="background:linear-gradient(135deg,#6366f1,#4f46e5)">
+            <span class="material-symbols-outlined text-white text-[32px]"
+              style="font-variation-settings:'FILL' 1">quiz</span>
+          </div>
+          <div class="p-5">
+            <div class="flex items-start justify-between mb-3">
+              <div>
+                <h3 class="font-display font-black text-gray-900">Tạo câu hỏi ôn thi</h3><span
+                  class="text-xs text-gray-400">ChatGPT · Ôn tập</span>
+              </div>
+              <span class="badge-violet">Ôn tập</span>
+            </div>
+            <p class="text-sm text-gray-500 leading-relaxed mb-4 italic">"Tạo 10 câu hỏi ôn thi về [X] kèm đáp án gợi
+              ý..."</p>
+            <div class="flex items-center justify-between pt-3 border-t border-gray-100">
+              <span class="text-xs text-gray-400">❤️ 1,580 lượt dùng</span>
+              <button class="copy-btn" onclick="copyPrompt(this)"><span
+                  class="material-symbols-outlined text-[15px]">content_copy</span> Sao chép</button>
+            </div>
+          </div>
+        </div>
+        <div class="prompt-card reveal"
+          data-prompt="Hãy giúp tôi tạo nội dung slide thuyết trình về [X] gồm 8 slide. Với mỗi slide: tiêu đề, 3-4 bullet points nội dung chính, gợi ý hình ảnh minh họa phù hợp.">
+          <div class="prompt-card-top" style="background:linear-gradient(135deg,#8b5cf6,#7c3aed)">
+            <span class="material-symbols-outlined text-white text-[32px]"
+              style="font-variation-settings:'FILL' 1">present_to_all</span>
+          </div>
+          <div class="p-5">
+            <div class="flex items-start justify-between mb-3">
+              <div>
+                <h3 class="font-display font-black text-gray-900">Tạo nội dung slide</h3><span
+                  class="text-xs text-gray-400">Gemini · Thuyết trình</span>
+              </div>
+              <span class="badge-violet">Thuyết trình</span>
+            </div>
+            <p class="text-sm text-gray-500 leading-relaxed mb-4 italic">"Tạo 8 slide thuyết trình về [X] với tiêu đề,
+              bullet points..."</p>
+            <div class="flex items-center justify-between pt-3 border-t border-gray-100">
+              <span class="text-xs text-gray-400">❤️ 723 lượt dùng</span>
+              <button class="copy-btn" onclick="copyPrompt(this)"><span
+                  class="material-symbols-outlined text-[15px]">content_copy</span> Sao chép</button>
+            </div>
+          </div>
+        </div>
+        <div class="prompt-card reveal"
+          data-prompt="Đóng vai giáo sư hướng dẫn nghiên cứu. Review đoạn văn sau và chỉ ra: 1) Điểm mạnh, 2) Điểm cần cải thiện, 3) Gợi ý cụ thể để nâng cao chất lượng học thuật: [dán đoạn văn vào đây]">
+          <div class="prompt-card-top" style="background:linear-gradient(135deg,#1e90ff,#6366f1)">
+            <span class="material-symbols-outlined text-white text-[32px]"
+              style="font-variation-settings:'FILL' 1">rate_review</span>
+          </div>
+          <div class="p-5">
+            <div class="flex items-start justify-between mb-3">
+              <div>
+                <h3 class="font-display font-black text-gray-900">Review bài viết</h3><span
+                  class="text-xs text-gray-400">ChatGPT · Nghiên cứu</span>
+              </div>
+              <span class="badge-blue">Nghiên cứu</span>
+            </div>
+            <p class="text-sm text-gray-500 leading-relaxed mb-4 italic">"Đóng vai giáo sư, review bài viết: điểm mạnh,
+              yếu, gợi ý..."</p>
+            <div class="flex items-center justify-between pt-3 border-t border-gray-100">
+              <span class="text-xs text-gray-400">❤️ 654 lượt dùng</span>
+              <button class="copy-btn" onclick="copyPrompt(this)"><span
+                  class="material-symbols-outlined text-[15px]">content_copy</span> Sao chép</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ LEARNING HUB ═══ -->
+  <section id="learning-hub" class="py-24 bg-surface">
+    <div class="max-w-[1440px] mx-auto px-6 lg:px-12">
+      <div class="text-center mb-12 reveal">
+        <div class="section-badge bg-indigo-50 text-secondary border-indigo-200">📚 Lộ trình học</div>
+        <h2 class="font-display font-black text-4xl lg:text-5xl text-gray-900 mt-4 mb-4">Học AI từ<br /><span
+            class="text-gradient">cơ bản đến nâng cao</span></h2>
+        <p class="text-muted max-w-xl mx-auto">Không cần nền tảng kỹ thuật — chỉ cần sự tò mò và ham học hỏi.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="level-card border-l-4 border-primary reveal">
+          <div class="flex items-center gap-4 mb-5">
+            <div class="w-14 h-14 rounded-2xl flex items-center justify-center shadow-lg shadow-blue-200"
+              style="background:linear-gradient(135deg,#1e90ff,#1565c0)">
+              <span class="material-symbols-outlined text-white text-[28px]"
+                style="font-variation-settings:'FILL' 1">looks_one</span>
+            </div>
+            <div>
+              <div class="section-badge bg-blue-50 text-primary border-blue-200 text-xs">Cơ bản</div>
+              <h3 class="font-display font-black text-xl text-gray-900 mt-1">AI là gì & Bắt đầu</h3>
+            </div>
+          </div>
+          <p class="text-gray-600 text-sm leading-relaxed mb-5">Hiểu AI hoạt động, công cụ phổ biến và cách đặt câu hỏi
+            hiệu quả.</p>
+          <ul class="flex flex-col gap-2.5 mb-6">
+            <li class="flex items-center gap-2 text-sm text-gray-700"><span
+                class="w-5 h-5 rounded-full bg-blue-100 flex items-center justify-center flex-shrink-0"><span
+                  class="material-symbols-outlined text-primary text-[13px]"
+                  style="font-variation-settings:'FILL' 1">check</span></span>AI hoạt động như thế nào?</li>
+            <li class="flex items-center gap-2 text-sm text-gray-700"><span
+                class="w-5 h-5 rounded-full bg-blue-100 flex items-center justify-center flex-shrink-0"><span
+                  class="material-symbols-outlined text-primary text-[13px]"
+                  style="font-variation-settings:'FILL' 1">check</span></span>ChatGPT, Gemini, Copilot</li>
+            <li class="flex items-center gap-2 text-sm text-gray-700"><span
+                class="w-5 h-5 rounded-full bg-blue-100 flex items-center justify-center flex-shrink-0"><span
+                  class="material-symbols-outlined text-primary text-[13px]"
+                  style="font-variation-settings:'FILL' 1">check</span></span>Viết prompt cơ bản đầu tiên</li>
+            <li class="flex items-center gap-2 text-sm text-gray-700"><span
+                class="w-5 h-5 rounded-full bg-blue-100 flex items-center justify-center flex-shrink-0"><span
+                  class="material-symbols-outlined text-primary text-[13px]"
+                  style="font-variation-settings:'FILL' 1">check</span></span>Tránh các lỗi phổ biến</li>
+          </ul>
+          <div class="h-2 bg-blue-100 rounded-full mb-4">
+            <div class="h-2 rounded-full" style="width:100%;background:linear-gradient(90deg,#1e90ff,#3d3aa0)"></div>
+          </div>
+          <a href="#"
+            class="inline-flex items-center gap-2 text-primary font-black text-sm hover:gap-3 transition-all">Bắt đầu
+            ngay <span class="material-symbols-outlined text-[16px]">arrow_forward</span></a>
+        </div>
+        <div class="level-card border-l-4 border-secondary reveal">
+          <div class="flex items-center gap-4 mb-5">
+            <div class="w-14 h-14 rounded-2xl flex items-center justify-center shadow-lg shadow-indigo-200"
+              style="background:linear-gradient(135deg,#3d3aa0,#2e2b8a)">
+              <span class="material-symbols-outlined text-white text-[28px]"
+                style="font-variation-settings:'FILL' 1">looks_two</span>
+            </div>
+            <div>
+              <div class="section-badge bg-indigo-50 text-secondary border-indigo-200 text-xs">Trung cấp</div>
+              <h3 class="font-display font-black text-xl text-gray-900 mt-1">Prompt Engineering</h3>
+            </div>
+          </div>
+          <p class="text-gray-600 text-sm leading-relaxed mb-5">Viết prompt chuyên nghiệp, xây dựng workflow AI hỗ trợ
+            nghiên cứu.</p>
+          <ul class="flex flex-col gap-2.5 mb-6">
+            <li class="flex items-center gap-2 text-sm text-gray-700"><span
+                class="w-5 h-5 rounded-full bg-indigo-100 flex items-center justify-center flex-shrink-0"><span
+                  class="material-symbols-outlined text-secondary text-[13px]"
+                  style="font-variation-settings:'FILL' 1">check</span></span>Kỹ thuật viết prompt nâng cao</li>
+            <li class="flex items-center gap-2 text-sm text-gray-700"><span
+                class="w-5 h-5 rounded-full bg-indigo-100 flex items-center justify-center flex-shrink-0"><span
+                  class="material-symbols-outlined text-secondary text-[13px]"
+                  style="font-variation-settings:'FILL' 1">check</span></span>AI hỗ trợ nghiên cứu khoa học</li>
+            <li class="flex items-center gap-2 text-sm text-gray-700"><span
+                class="w-5 h-5 rounded-full bg-indigo-100 flex items-center justify-center flex-shrink-0"><span
+                  class="material-symbols-outlined text-secondary text-[13px]"
+                  style="font-variation-settings:'FILL' 1">check</span></span>Tự động hóa quy trình học</li>
+            <li class="flex items-center gap-2 text-sm text-gray-700"><span
+                class="w-5 h-5 rounded-full bg-indigo-100 flex items-center justify-center flex-shrink-0"><span
+                  class="material-symbols-outlined text-secondary text-[13px]"
+                  style="font-variation-settings:'FILL' 1">check</span></span>Kiểm chứng thông tin AI</li>
+          </ul>
+          <div class="h-2 bg-indigo-100 rounded-full mb-4">
+            <div class="h-2 rounded-full" style="width:65%;background:linear-gradient(90deg,#3d3aa0,#6366f1)"></div>
+          </div>
+          <a href="#"
+            class="inline-flex items-center gap-2 text-secondary font-black text-sm hover:gap-3 transition-all">Tiếp tục
+            học <span class="material-symbols-outlined text-[16px]">arrow_forward</span></a>
+        </div>
+        <div class="level-card border-l-4 border-sky-500 reveal">
+          <div class="flex items-center gap-4 mb-5">
+            <div class="w-14 h-14 rounded-2xl flex items-center justify-center shadow-lg shadow-sky-200"
+              style="background:linear-gradient(135deg,#0ea5e9,#0284c7)">
+              <span class="material-symbols-outlined text-white text-[28px]"
+                style="font-variation-settings:'FILL' 1">looks_3</span>
+            </div>
+            <div>
+              <div class="section-badge bg-sky-50 text-sky-700 border-sky-200 text-xs">Nâng cao</div>
+              <h3 class="font-display font-black text-xl text-gray-900 mt-1">AI trong Nghiên cứu</h3>
+            </div>
+          </div>
+          <p class="text-gray-600 text-sm leading-relaxed mb-5">Tích hợp AI vào nghiên cứu chuyên sâu và xuất bản học
+            thuật.</p>
+          <ul class="flex flex-col gap-2.5 mb-6">
+            <li class="flex items-center gap-2 text-sm text-gray-700"><span
+                class="w-5 h-5 rounded-full bg-sky-100 flex items-center justify-center flex-shrink-0"><span
+                  class="material-symbols-outlined text-sky-600 text-[13px]"
+                  style="font-variation-settings:'FILL' 1">check</span></span>AI phân tích dữ liệu nghiên cứu</li>
+            <li class="flex items-center gap-2 text-sm text-gray-700"><span
+                class="w-5 h-5 rounded-full bg-sky-100 flex items-center justify-center flex-shrink-0"><span
+                  class="material-symbols-outlined text-sky-600 text-[13px]"
+                  style="font-variation-settings:'FILL' 1">check</span></span>Viết báo khoa học với AI</li>
+            <li class="flex items-center gap-2 text-sm text-gray-700"><span
+                class="w-5 h-5 rounded-full bg-sky-100 flex items-center justify-center flex-shrink-0"><span
+                  class="material-symbols-outlined text-sky-600 text-[13px]"
+                  style="font-variation-settings:'FILL' 1">check</span></span>Đạo đức trong nghiên cứu AI</li>
+            <li class="flex items-center gap-2 text-sm text-gray-700"><span
+                class="w-5 h-5 rounded-full bg-sky-100 flex items-center justify-center flex-shrink-0"><span
+                  class="material-symbols-outlined text-sky-600 text-[13px]"
+                  style="font-variation-settings:'FILL' 1">check</span></span>Xu hướng AI tương lai</li>
+          </ul>
+          <div class="h-2 bg-sky-100 rounded-full mb-4">
+            <div class="h-2 rounded-full" style="width:20%;background:linear-gradient(90deg,#0ea5e9,#1e90ff)"></div>
+          </div>
+          <a href="#"
+            class="inline-flex items-center gap-2 text-sky-600 font-black text-sm hover:gap-3 transition-all">Khám phá
+            <span class="material-symbols-outlined text-[16px]">arrow_forward</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ AI CÓ TRÁCH NHIỆM ═══ -->
+  <section id="ai-ethics" class="py-24 bg-white">
+    <div class="max-w-[1440px] mx-auto px-6 lg:px-12">
+      <div class="text-center mb-12 reveal">
+        <div class="section-badge bg-indigo-50 text-secondary border-indigo-200">🛡️ AI có trách nhiệm</div>
+        <h2 class="font-display font-black text-4xl lg:text-5xl text-gray-900 mt-4 mb-4">Sử dụng AI<br /><span
+            class="text-gradient">đúng đắn & có đạo đức</span></h2>
+        <p class="text-muted max-w-xl mx-auto">Checklist giúp sinh viên tránh vi phạm học thuật và sử dụng AI minh bạch,
+          trách nhiệm.</p>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
+        <div class="bg-surface rounded-3xl border border-indigo-100 p-8 shadow-sm reveal">
+          <h3 class="font-display font-black text-xl text-gray-900 mb-6 flex items-center gap-3">
+            <span class="w-10 h-10 rounded-xl flex items-center justify-center"
+              style="background:linear-gradient(135deg,#1e90ff,#3d3aa0)">
+              <span class="material-symbols-outlined text-white text-[20px]"
+                style="font-variation-settings:'FILL' 1">checklist</span>
+            </span>
+            Checklist trước khi nộp bài
+          </h3>
+          <div id="checklist" class="flex flex-col gap-3"></div>
+          <div class="mt-6 p-4 bg-blue-50 rounded-2xl border border-blue-100">
+            <div class="flex justify-between text-sm font-bold text-gray-700 mb-2">
+              <span>Tiến độ kiểm tra</span><span id="progress-text">0/5 hoàn thành</span>
+            </div>
+            <div class="h-3 bg-blue-100 rounded-full overflow-hidden">
+              <div id="progress-fill" class="h-3 rounded-full progress-bar-fill" style="width:0%"></div>
+            </div>
+          </div>
+        </div>
+        <div class="flex flex-col gap-4 reveal">
+          <div class="bg-white rounded-2xl border border-red-100 p-6 hover:shadow-md transition-all">
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-2xl bg-red-500 flex items-center justify-center flex-shrink-0"><span
+                  class="material-symbols-outlined text-white text-[22px]"
+                  style="font-variation-settings:'FILL' 1">warning</span></div>
+              <div>
+                <h4 class="font-display font-black text-gray-900 mb-1">Không được làm</h4>
+                <p class="text-sm text-gray-600 leading-relaxed">Nộp toàn bộ bài AI tạo ra mà không chỉnh sửa, không
+                  trích dẫn, không khai báo với giảng viên.</p>
+              </div>
+            </div>
+          </div>
+          <div class="bg-white rounded-2xl border border-blue-100 p-6 hover:shadow-md transition-all">
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-2xl flex items-center justify-center flex-shrink-0"
+                style="background:linear-gradient(135deg,#1e90ff,#3d3aa0)"><span
+                  class="material-symbols-outlined text-white text-[22px]"
+                  style="font-variation-settings:'FILL' 1">thumb_up</span></div>
+              <div>
+                <h4 class="font-display font-black text-gray-900 mb-1">Nên làm</h4>
+                <p class="text-sm text-gray-600 leading-relaxed">Dùng AI như công cụ hỗ trợ, tự kiểm tra lại, ghi chú rõ
+                  phần nào có sự hỗ trợ của AI.</p>
+              </div>
+            </div>
+          </div>
+          <div class="bg-white rounded-2xl border border-indigo-100 p-6 hover:shadow-md transition-all">
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-2xl bg-indigo-500 flex items-center justify-center flex-shrink-0"><span
+                  class="material-symbols-outlined text-white text-[22px]"
+                  style="font-variation-settings:'FILL' 1">emoji_objects</span></div>
+              <div>
+                <h4 class="font-display font-black text-gray-900 mb-1">Nguyên tắc vàng</h4>
+                <p class="text-sm text-gray-600 leading-relaxed">AI là công cụ hỗ trợ tư duy, không phải thay thế tư
+                  duy. Bạn là người chịu trách nhiệm cuối cùng.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ TESTIMONIALS ═══ -->
+  <section id="testimonials" class="py-24 bg-surface">
+    <div class="max-w-[1440px] mx-auto px-6 lg:px-12">
+      <div class="text-center mb-12 reveal">
+        <div class="section-badge bg-yellow-50 text-yellow-700 border-yellow-200">⭐ Đánh giá</div>
+        <h2 class="font-display font-black text-4xl lg:text-5xl text-gray-900 mt-4 mb-4">Sinh viên nói gì về<br /><span
+            class="text-gradient">ULIS AI?</span></h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+        <div class="testimonial-card reveal">
+          <div class="stars mb-4">★★★★★</div>
+          <p class="text-gray-600 text-sm leading-relaxed mb-5 italic">"Nhờ ULIS AI, mình đã biết cách dùng ChatGPT đúng
+            cách để nghiên cứu. Tiết kiệm rất nhiều thời gian mà vẫn đảm bảo chất lượng học thuật!"</p>
+          <div class="flex items-center gap-3">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop&crop=face"
+              alt="Nguyễn Thảo" class="w-10 h-10 rounded-full object-cover" />
+            <div>
+              <div class="font-bold text-sm text-gray-900">Nguyễn Thảo</div>
+              <div class="text-xs text-gray-400">Sinh viên năm 3 – ĐH Ngoại ngữ</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal">
+          <div class="stars mb-4">★★★★★</div>
+          <p class="text-gray-600 text-sm leading-relaxed mb-5 italic">"Thư viện prompt cực kỳ hữu ích! Mình dùng prompt
+            ôn thi và viết luận mỗi ngày. Điểm số cải thiện rõ rệt từ khi biết đến trang này."</p>
+          <div class="flex items-center gap-3">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=face"
+              alt="Trần Minh" class="w-10 h-10 rounded-full object-cover" />
+            <div>
+              <div class="font-bold text-sm text-gray-900">Trần Minh</div>
+              <div class="text-xs text-gray-400">Sinh viên năm 2 – ĐH Bách Khoa HN</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal">
+          <div class="stars mb-4">★★★★☆</div>
+          <p class="text-gray-600 text-sm leading-relaxed mb-5 italic">"Phần AI có trách nhiệm rất quan trọng mà ít nơi
+            đề cập. Mình hiểu rõ ranh giới giữa hỗ trợ và gian lận học thuật."</p>
+          <div class="flex items-center gap-3">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&h=80&fit=crop&crop=face"
+              alt="Lê Anh" class="w-10 h-10 rounded-full object-cover" />
+            <div>
+              <div class="font-bold text-sm text-gray-900">Lê Anh</div>
+              <div class="text-xs text-gray-400">Sinh viên năm 4 – ĐH Kinh tế QD</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Rating summary -->
+      <div class="rounded-3xl p-8 flex flex-col md:flex-row items-center gap-8 text-white reveal"
+        style="background:linear-gradient(135deg,#0a0e3d,#1a237e,#1565c0)">
+        <div class="text-center">
+          <div class="font-display font-black text-6xl">4.9</div>
+          <div class="text-2xl text-yellow-300 mt-1">★★★★★</div>
+          <div class="text-blue-200 text-sm mt-1">Trên 5.0 điểm</div>
+        </div>
+        <div class="flex-1 flex flex-col gap-2 w-full">
+          <div class="flex items-center gap-3"><span class="text-sm w-16 text-blue-200">5 sao</span>
+            <div class="flex-1 h-2.5 bg-white/20 rounded-full">
+              <div class="h-2.5 bg-white rounded-full" style="width:85%"></div>
+            </div><span class="text-sm w-8 text-blue-200">85%</span>
+          </div>
+          <div class="flex items-center gap-3"><span class="text-sm w-16 text-blue-200">4 sao</span>
+            <div class="flex-1 h-2.5 bg-white/20 rounded-full">
+              <div class="h-2.5 bg-white rounded-full" style="width:13%"></div>
+            </div><span class="text-sm w-8 text-blue-200">13%</span>
+          </div>
+          <div class="flex items-center gap-3"><span class="text-sm w-16 text-blue-200">3 sao</span>
+            <div class="flex-1 h-2.5 bg-white/20 rounded-full">
+              <div class="h-2.5 bg-white rounded-full" style="width:2%"></div>
+            </div><span class="text-sm w-8 text-blue-200">2%</span>
+          </div>
+        </div>
+        <div class="text-center">
+          <div class="font-display font-black text-4xl">5,000+</div>
+          <div class="text-blue-200 text-sm mt-1">Lượt đánh giá</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FORM ĐĂNG KÝ ═══ -->
+  <section id="register" class="py-24 bg-white">
+    <div class="max-w-2xl mx-auto px-6 lg:px-12">
+      <div class="text-center mb-10 reveal">
+        <div class="section-badge bg-blue-50 text-primary border-blue-200">📝 Đăng ký</div>
+        <h2 class="font-display font-black text-4xl lg:text-5xl text-gray-900 mt-4 mb-4">Tham gia <span
+            class="text-gradient">miễn phí</span></h2>
+        <p class="text-muted">Nhận thông báo khóa học mới, prompt và sự kiện AI dành cho sinh viên.</p>
+      </div>
+      <div class="bg-surface rounded-3xl border border-indigo-100 p-8 shadow-sm reveal">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mb-5">
+          <div>
+            <label class="block text-sm font-bold text-gray-700 mb-2">Họ và tên <span
+                class="text-red-400">*</span></label>
+            <input type="text" id="reg-name" placeholder="Nguyễn Văn A"
+              class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-blue-300 focus:border-primary text-sm transition-all bg-white" />
+          </div>
+          <div>
+            <label class="block text-sm font-bold text-gray-700 mb-2">Email <span class="text-red-400">*</span></label>
+            <input type="email" id="reg-email" placeholder="email@example.com"
+              class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-blue-300 focus:border-primary text-sm transition-all bg-white" />
+          </div>
+          <div>
+            <label class="block text-sm font-bold text-gray-700 mb-2">Trường đại học</label>
+            <input type="text" id="reg-school" placeholder="VD: ĐH Ngoại ngữ – ĐHQGHN"
+              class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-blue-300 focus:border-primary text-sm transition-all bg-white" />
+          </div>
+          <div>
+            <label class="block text-sm font-bold text-gray-700 mb-2">Năm học</label>
+            <select id="reg-year"
+              class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-blue-300 focus:border-primary text-sm bg-white transition-all">
+              <option value="">-- Chọn năm học --</option>
+              <option>Năm 1</option>
+              <option>Năm 2</option>
+              <option>Năm 3</option>
+              <option>Năm 4</option>
+              <option>Sau đại học</option>
+            </select>
+          </div>
+        </div>
+        <div class="mb-6">
+          <label class="block text-sm font-bold text-gray-700 mb-3">Bạn muốn học gì?</label>
+          <div class="flex flex-wrap gap-2">
+            <label class="interest-tag"><input type="checkbox" class="hidden" /> Prompt Engineering</label>
+            <label class="interest-tag"><input type="checkbox" class="hidden" /> Viết luận với AI</label>
+            <label class="interest-tag"><input type="checkbox" class="hidden" /> Nghiên cứu khoa học</label>
+            <label class="interest-tag"><input type="checkbox" class="hidden" /> AI có đạo đức</label>
+            <label class="interest-tag"><input type="checkbox" class="hidden" /> Công cụ AI mới nhất</label>
+          </div>
+        </div>
+        <button onclick="handleRegister()"
+          class="w-full text-white font-black py-4 rounded-2xl transition-all flex items-center justify-center gap-2 text-base shadow-lg shadow-blue-200 hover:-translate-y-0.5 hover:shadow-xl"
+          style="background:linear-gradient(90deg,#1e90ff,#3d3aa0)">
+          <span class="material-symbols-outlined text-[20px]" style="font-variation-settings:'FILL' 1">how_to_reg</span>
+          Đăng ký ngay — Hoàn toàn miễn phí
+        </button>
+        <p class="text-center text-xs text-gray-400 mt-3">🔒 Chúng tôi cam kết bảo mật thông tin. Không spam.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ LIÊN HỆ ═══ -->
+  <section id="contact" class="py-24 bg-surface">
+    <div class="max-w-[1440px] mx-auto px-6 lg:px-12">
+      <div class="text-center mb-12 reveal">
+        <div class="section-badge bg-blue-50 text-primary border-blue-200">📬 Liên hệ</div>
+        <h2 class="font-display font-black text-4xl lg:text-5xl text-gray-900 mt-4 mb-4">Kết nối với<br /><span
+            class="text-gradient">chúng tôi</span></h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
+        <div class="contact-card reveal">
+          <div class="w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg shadow-blue-200"
+            style="background:linear-gradient(135deg,#1e90ff,#1565c0)">
+            <span class="material-symbols-outlined text-white text-[30px]"
+              style="font-variation-settings:'FILL' 1">email</span>
+          </div>
+          <h3 class="font-display font-black text-gray-900 mb-1 text-center">Email</h3>
+          <p class="text-gray-400 text-xs text-center mb-3">Phản hồi trong 24 giờ</p>
+          <a href="mailto:haduchuy13042006@gmail.com"
+            class="block text-center text-primary font-bold text-sm hover:underline">haduchuy13042006@gmail.com</a>
+        </div>
+        <div class="contact-card reveal">
+          <div class="w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg shadow-indigo-200"
+            style="background:linear-gradient(135deg,#3d3aa0,#2e2b8a)">
+            <span class="material-symbols-outlined text-white text-[30px]"
+              style="font-variation-settings:'FILL' 1">phone_in_talk</span>
+          </div>
+          <h3 class="font-display font-black text-gray-900 mb-1 text-center">Điện thoại</h3>
+          <p class="text-gray-400 text-xs text-center mb-3">Thứ 2 – Thứ 6, 8:00–17:00</p>
+          <a href="tel:+84345088686" class="block text-center text-secondary font-bold text-sm hover:underline">034 5088 686</a>
+        </div>
+        <div class="contact-card reveal">
+          <div class="w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg shadow-sky-200"
+            style="background:linear-gradient(135deg,#0ea5e9,#0284c7)">
+            <span class="material-symbols-outlined text-white text-[30px]"
+              style="font-variation-settings:'FILL' 1">location_on</span>
+          </div>
+          <h3 class="font-display font-black text-gray-900 mb-1 text-center">Địa chỉ</h3>
+          <p class="text-gray-400 text-xs text-center mb-3">Trụ sở chính</p>
+          <span class="block text-center text-sky-600 font-bold text-sm">Phạm Văn Đồng, Cầu Giấy, HN</span>
+        </div>
+      </div>
+      <div class="flex items-center justify-center gap-4 mt-10 reveal">
+        <span class="text-sm text-gray-500 font-semibold">Theo dõi chúng tôi:</span>
+        <a href="#" class="social-btn bg-blue-50 hover:bg-primary text-primary hover:text-white"><span
+            class="material-symbols-outlined text-[20px]">group</span></a>
+        <a href="#" class="social-btn bg-blue-50 hover:bg-primary text-primary hover:text-white"><span
+            class="material-symbols-outlined text-[20px]"
+            style="font-variation-settings:'FILL' 1">play_circle</span></a>
+        <a href="#" class="social-btn bg-blue-50 hover:bg-secondary text-secondary hover:text-white"><span
+            class="material-symbols-outlined text-[20px]" style="font-variation-settings:'FILL' 1">forum</span></a>
+        <a href="#" class="social-btn bg-blue-50 hover:bg-secondary text-secondary hover:text-white"><span
+            class="material-symbols-outlined text-[20px]" style="font-variation-settings:'FILL' 1">chat</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer style="background:linear-gradient(135deg,#0a0e3d,#1a237e)" class="text-blue-300/60 py-16 mt-auto">
+    <div class="max-w-[1440px] mx-auto px-6 lg:px-12">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
+        <div>
+          <img src="images/logo.png" alt="ULIS AI" class="h-12 w-auto mb-4 brightness-0 invert" />
+          <p class="text-sm leading-relaxed mb-5 text-blue-300/50">Trạm thông tin giúp sinh viên Việt Nam khai thác AI
+            một cách thông minh, đạo đức và hiệu quả.</p>
+          <div class="flex gap-3">
+            <a href="#"
+              class="w-9 h-9 rounded-xl bg-white/10 hover:bg-primary flex items-center justify-center transition-all"><span
+                class="material-symbols-outlined text-[16px] text-white">group</span></a>
+            <a href="#"
+              class="w-9 h-9 rounded-xl bg-white/10 hover:bg-primary flex items-center justify-center transition-all"><span
+                class="material-symbols-outlined text-[16px] text-white"
+                style="font-variation-settings:'FILL' 1">play_circle</span></a>
+            <a href="#"
+              class="w-9 h-9 rounded-xl bg-white/10 hover:bg-primary flex items-center justify-center transition-all"><span
+                class="material-symbols-outlined text-[16px] text-white"
+                style="font-variation-settings:'FILL' 1">forum</span></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="font-display font-black text-sm mb-4 text-white">Tính năng</h4>
+          <ul class="flex flex-col gap-2.5 text-sm">
+            <li><a href="#prompt-library" class="hover:text-blue-300 transition-colors">Thư viện Prompt</a></li>
+            <li><a href="#learning-hub" class="hover:text-blue-300 transition-colors">Lộ trình học AI</a></li>
+            <li><a href="#ai-ethics" class="hover:text-blue-300 transition-colors">AI có trách nhiệm</a></li>
+            <li><a href="#testimonials" class="hover:text-blue-300 transition-colors">Đánh giá</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-display font-black text-sm mb-4 text-white">Tài nguyên</h4>
+          <ul class="flex flex-col gap-2.5 text-sm">
+            <li><a href="#video-section" class="hover:text-blue-300 transition-colors">Video hướng dẫn</a></li>
+            <li><a href="#" class="hover:text-blue-300 transition-colors">Blog & Tin tức AI</a></li>
+            <li><a href="#" class="hover:text-blue-300 transition-colors">Câu hỏi thường gặp</a></li>
+            <li><a href="#" class="hover:text-blue-300 transition-colors">Cộng đồng Discord</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-display font-black text-sm mb-4 text-white">Liên hệ</h4>
+          <ul class="flex flex-col gap-2.5 text-sm">
+            <li class="flex items-center gap-2"><span
+                class="material-symbols-outlined text-[15px] text-primary">email</span><a
+                href="mailto:haduchuy13042006@gmail.com"
+                class="hover:text-blue-300 transition-colors">haduchuy13042006@gmail.com</a></li>
+            <li class="flex items-center gap-2"><span
+                class="material-symbols-outlined text-[15px] text-primary">phone</span><a href="tel:+84345088686"
+                class="hover:text-blue-300 transition-colors">034 508 8686</a></li>
+            <li class="flex items-center gap-2"><span
+                class="material-symbols-outlined text-[15px] text-primary">location_on</span><span>Cầu Giấy, Hà
+                Nội</span></li>
+          </ul>
+        </div>
+      </div>
+      <div
+        class="border-t border-white/10 pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-blue-300/30">
+        <span>© 2026 ULIS AI Learning Hub – SMART | ETHICAL | EFFECTIVE</span>
+        <span>Làm với ❤️ dành cho sinh viên Việt Nam</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast -->
+  <div id="toast" role="status">
+    <div class="toast-icon"><span class="material-symbols-outlined text-white text-[14px]"
+        style="font-variation-settings:'FILL' 1">check</span></div>
+    <span id="toast-msg">Đã sao chép!</span>
+  </div>
+  <button id="scrollTopBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+    <span class="material-symbols-outlined text-[20px]">keyboard_arrow_up</span>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>
